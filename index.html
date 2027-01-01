@@ -25,37 +25,48 @@ small{font-size:13px}img,svg{display:block}ol,ul{list-style:none}
 .ic{flex:none}.dib{display:block;flex:none}.esc{width:100%;height:100%}
 
 /* ===== Portada ===== */
-.hero{background:#0b090d;padding:clamp(22px,2.6vw,42px) clamp(20px,3.2vw,52px) clamp(26px,3vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);column-gap:clamp(28px,5vw,90px);row-gap:clamp(22px,3vw,44px);align-items:end}
-.marca0{grid-column:1/-1;display:flex;align-items:center;gap:12px;font-weight:650}.marca0 svg{width:44px;height:44px;color:#f4eff6}
-.hero h1{font:680 clamp(36px,4.7vw,80px)/.98 Anybody,sans-serif;font-stretch:112%;letter-spacing:-.035em;text-wrap:balance;}.hero h1 span{display:inline-block}
-.intro p{font-size:clamp(16px,1.3vw,20px);line-height:1.45;color:#c9bfd0;max-width:44ch;margin-top:16px;text-wrap:pretty}
-.indice{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:24px;align-self:start}
-.indice button{text-align:left;min-height:36px;color:#d5cbdb;font-size:16px;line-height:1.3;border-radius:6px}.indice button:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
-.indice .ig{color:#f4eff6;font-weight:700;font-size:17px;margin-bottom:4px}
-.gt{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px;padding:clamp(34px,3.6vw,58px) clamp(20px,3.2vw,52px) clamp(16px,1.6vw,26px);background:#0b090d}
-.gt h2{font:650 clamp(25px,2.3vw,36px)/1.1 Anybody,sans-serif;font-stretch:108%;letter-spacing:-.025em;scroll-margin-top:28px}.gt p{color:#c9bfd0;font-size:17px}
-.port>section:first-child .gt{padding-top:clamp(18px,1.6vw,26px)}
-.fichas{display:grid;grid-template-columns:1fr 1fr}
-.ficha{position:relative;overflow:hidden;background:var(--bg);color:var(--tx);isolation:isolate;min-height:clamp(390px,29vw,470px);padding:clamp(24px,2.6vw,44px) clamp(20px,3.2vw,52px);display:flex;--an:252px}
-.txt{width:calc(100% - var(--an) - 28px);max-width:390px;display:flex;flex-direction:column;align-items:flex-start}
-.ficha h3{font:var(--tf);font-stretch:var(--ts,100%);letter-spacing:-.02em;text-wrap:balance}.nom{font-size:15px;margin-top:8px}
-.ficha dl{display:grid;gap:14px;margin:22px 0 24px}.ficha dt{display:flex;align-items:center;gap:7px;font-weight:720;font-size:15px}.ficha dd{margin:2px 0 0;font-size:17px;line-height:1.38;text-wrap:pretty}
-.abre{margin-top:auto;min-height:46px;padding:0 14px 0 18px;border-radius:99px;background:var(--tx);color:var(--bg);font-weight:680;font-size:16px;display:inline-flex;align-items:center;gap:6px}.abre:after{content:"";position:absolute;inset:0;z-index:2;cursor:pointer}
-.abrew{position:relative;z-index:3;min-height:46px;margin:6px 0 0 -2px;padding:0 4px;font-weight:650;font-size:16px;color:inherit;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px;text-align:left}.abrew:hover{text-decoration-thickness:3px}.abrew:focus-visible{outline-color:var(--tx)}
-.abre:focus-visible{outline-color:var(--tx);outline-offset:3px}.abre .ic{transition:transform .25s}.ficha:hover .abre .ic{transform:translateX(3px)}
-.mini,.minin{position:absolute;overflow:hidden;background:#120f14;pointer-events:none;box-shadow:0 0 0 1.500px #ffffff26,0 26px 60px #0004;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
-.mini{--z:.672;right:clamp(20px,3.2vw,52px);top:clamp(30px,2.8vw,46px);width:375px;height:760px;transform-origin:100% 0;transform:scale(var(--z));border-radius:44px;border:9px solid #120f14}
-.ficha:hover .mini,.ficha:focus-within .mini{transform:translateY(-10px) scale(var(--z))}
-.ficha.ancha{grid-column:1/-1;min-height:clamp(430px,33vw,540px)}.ancha .mini{--z:.76;right:auto;left:clamp(440px,33vw,620px);transform-origin:0 0}
-.minin{left:calc(clamp(440px,33vw,620px) + 309px);top:clamp(64px,6vw,96px);width:1160px;height:760px;border-radius:16px;transform-origin:0 0;transform:scale(.62)}
-.ancha dd{max-width:22em}
-.piep{padding:36px clamp(20px,3.2vw,52px) 44px;color:#b3a9ba;font-size:15px;max-width:80ch}
-@media(min-width:1640px){.ficha.ancha{min-height:600px}.ancha .mini{--z:.92}.minin{left:calc(clamp(440px,33vw,620px) + 373px);transform:scale(.82)}.ficha{--an:282px}.ficha:not(.ancha) .mini{--z:.752}.txt{max-width:460px}}
-@media(max-width:1240px){.ficha{--an:200px}.mini{--z:.53}}
-@media(max-width:1099px){.minin{display:none}.ancha .mini{--z:.8;left:auto;right:9vw;transform-origin:100% 0}.ficha.ancha{min-height:400px}.hero{grid-template-columns:minmax(0,1fr)}.hero h1{max-width:none}}
-@media(max-width:900px){.fichas{grid-template-columns:minmax(0,1fr)}.ficha,.ficha.ancha{min-height:330px;--an:260px}.mini,.ancha .mini{--z:.69;right:clamp(20px,5vw,52px)}}
-@media(max-width:600px){.indice{display:flex;gap:8px;overflow-x:auto;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}.indice::-webkit-scrollbar{display:none}.indice ul{display:none}.indice>div{flex:none}.indice .ig{min-height:44px;margin:0;padding:0 16px;border:1px solid #5a4f61;border-radius:99px;font-size:15px;font-weight:600;white-space:nowrap}
-.ficha,.ficha.ancha{--an:112px;min-height:0;padding:22px 20px}.txt{width:calc(100% - var(--an) - 6px)}.ficha h3{font-size:calc(var(--tm,24)*1px)}.ficha dl{margin:16px 0 20px;gap:11px}.ficha dd{font-size:16px}.mini,.ancha .mini{--z:.5;right:auto;left:calc(100% - 118px);top:30px;transform-origin:0 0}.gt{padding-top:34px}}
+.casa{--mx:clamp(16px,2.6vw,44px)}
+.cabz{display:flex;align-items:center;gap:10px;min-height:56px;padding:6px var(--mx);font-size:15px}.cabz svg{width:34px;height:34px;flex:none}.cabz p{color:#c9bfd0;margin-left:auto;text-align:right;line-height:1.35}
+/* Arriba: el negocio que escoges */
+.tengo{background:var(--bg);color:var(--tx);display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) minmax(0,1.05fr);height:clamp(500px,calc(100vh - 220px),600px);transition:background-color .5s;overflow:hidden;--foco:var(--tx)}
+.tg-t{padding:clamp(24px,3vw,48px) 32px 24px var(--mx);display:flex;flex-direction:column;align-items:flex-start;container-type:inline-size}
+.tengo h1{width:100%;font-weight:inherit}.tengo h1 span{display:block;font:650 clamp(22px,2vw,30px)/1.1 Schibsted,sans-serif;letter-spacing:-.02em;margin-bottom:10px}
+.tengo h1 b{display:block;font:var(--tf);font-stretch:var(--ts,100%);font-size:min(calc(var(--tm)*4.100px),calc(190cqi/var(--n)));line-height:.98;letter-spacing:-.03em}
+.tengo dl{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:auto 0 24px;max-width:560px}
+.casa dt{display:flex;align-items:center;gap:6px;font-weight:720;font-size:15px}.casa dd{font-size:15.500px;line-height:1.38;margin-top:2px;text-wrap:pretty}.tengo dd{font-size:17px}
+.entr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}
+.abre{min-height:44px;padding:0 16px;border-radius:10px;background:var(--tx);color:var(--bg);font-weight:680;font-size:15.500px;transition:transform .2s}.abre:hover{transform:translateY(-2px)}
+.abrew{min-height:44px;font-weight:650;font-size:15.500px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px}.abrew:hover{text-decoration-thickness:3px}
+.ficha{position:relative}.ficha .abre:hover{transform:none}.ficha .abre:after{content:"";position:absolute;inset:0;z-index:1}.ficha .abrew{position:relative;z-index:2}.ficha .abre:focus-visible{outline-offset:3px}
+.gran .abre{min-height:54px;padding:0 24px;font-size:18px;border-radius:12px}.gran .abrew{min-height:54px;font-size:17px}
+.casa button:focus-visible{outline-color:var(--tx,#e5a8d6)}
+.tg-v{position:relative;overflow:hidden}.tg-f{position:absolute;inset:0;background:var(--bg)}.tg-f>.ft{position:absolute;inset:0;width:100%;height:100%;background-position:var(--po)}
+.mini{position:absolute;overflow:hidden;background:#120f14;pointer-events:none;width:375px;height:760px;border:9px solid #120f14;border-radius:44px;box-shadow:0 0 0 1.500px #ffffff26,0 26px 60px #0006;transform-origin:0 0;transform:scale(var(--z))}
+.tengo .mini{--z:.74;left:30px;top:36px}
+.indice{grid-column:1/-1;display:flex;justify-content:space-between;gap:2px;overflow-x:auto;scrollbar-width:none;background:#0b090d;padding:5px calc(var(--mx) - 10px);position:relative}.indice::-webkit-scrollbar{display:none}
+.indice button{flex:none;min-height:46px;padding:0 10px;border-radius:9px;font-size:15px;font-weight:560;color:#d5cbdb;white-space:nowrap;transition:background-color .3s,color .3s}.indice button:hover{color:#fff;background:#ffffff14}.indice [aria-pressed=true],.indice [aria-pressed=true]:hover{background:var(--bg);color:var(--tx)}.casa .indice button:focus-visible{outline-color:#e5a8d6;outline-offset:-3px}
+/* Abajo: las trece, una al lado de la otra */
+.port{padding:0 var(--mx)}.gt{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding:clamp(26px,2.6vw,42px) 0 14px}
+.gt h2{font:650 clamp(23px,1.9vw,30px)/1.1 Anybody,sans-serif;font-stretch:108%;letter-spacing:-.025em}.gt p{color:#c9bfd0;font-size:16px}
+.fichas{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}.g-tiendas .fichas{grid-template-columns:repeat(5,minmax(0,1fr))}.g-servicios .fichas{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ficha{background:var(--bg);color:var(--tx);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;--z:.46}
+.fch{position:relative;height:214px;overflow:hidden;flex:none}.fch>.ft{position:absolute;inset:0;width:100%;height:100%;transition:scale .7s cubic-bezier(.16,1,.3,1)}.fch .mini{left:calc(50% - 375px*var(--z)/2);top:26px;transition:translate .5s cubic-bezier(.16,1,.3,1)}
+.ficha:hover .fch>.ft{scale:1.05}.ficha:hover .mini,.ficha:focus-within .mini{translate:0 -10px}
+.ficha .txt{padding:16px 16px 12px;display:flex;flex-direction:column;flex:1}.ficha h3{font:var(--tf);font-stretch:var(--ts,100%);font-size:calc(var(--tm)*.94px);line-height:1;letter-spacing:-.02em}.nom{font-size:15px;margin-top:5px}
+.ficha dl{display:grid;gap:10px;margin:14px 0 16px}.ficha .entr{margin-top:auto}
+.g-servicios .ficha{flex-direction:row}.g-servicios .fch{width:44%;height:auto;min-height:268px}.g-servicios .ficha{--z:.52}.g-servicios .ficha .txt{padding:20px}
+.piep{padding:30px var(--mx) 40px;color:#b3a9ba;font-size:15px;max-width:86ch}
+@media(min-width:1700px){.tengo{height:clamp(560px,calc(100vh - 150px),800px)}.tengo .mini{--z:.9}.fch{height:260px}.ficha{--z:.56}.g-servicios .fch{min-height:310px}}
+@media(max-width:1180px){.g-tiendas .fichas{grid-template-columns:repeat(6,minmax(0,1fr))}.g-tiendas .ficha{grid-column:span 2}.g-tiendas .ficha:nth-child(-n+2){grid-column:span 3}.g-cupos .fichas{grid-template-columns:repeat(2,minmax(0,1fr))}.indice{justify-content:flex-start}.tengo dl{grid-template-columns:1fr;gap:12px}.g-servicios .fch{width:40%}.tengo .mini{--z:.66}}
+@media(max-width:1000px){.g-servicios .ficha{--z:.36}}
+@media(max-width:760px){
+ .cabz{flex-wrap:wrap;gap:2px 8px;padding-block:8px}.cabz svg{width:28px;height:28px}.cabz p{flex-basis:100%;margin:0;text-align:left}
+ .tengo{display:flex;flex-direction:column;height:auto}.indice{order:-1}.tg-t{display:contents}.tengo h1{padding:16px var(--mx) 14px}.tengo h1 span{font-size:20px;margin-bottom:4px}.tengo h1 b{font-size:min(calc(var(--tm)*1.900px),calc(168vw/var(--n)));white-space:nowrap;line-height:1.05;height:60px;display:flex;align-items:center}
+ .tg-v{height:252px;order:1;flex:none}.tengo .mini{--z:.56;left:calc(50% - 105px);top:24px}.tengo dl{order:2;grid-template-columns:1fr 1fr;gap:14px;margin:14px var(--mx) 12px;min-height:106px}.tengo dd{font-size:15.500px}.gran{order:3;margin:0 var(--mx) 16px}
+ .port{padding:0 10px}.gt{padding-inline:6px}.fichas,.g-tiendas .fichas,.g-servicios .fichas,.g-cupos .fichas{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .g-tiendas .ficha,.g-tiendas .ficha:nth-child(-n+2){grid-column:auto}.ficha,.g-servicios .ficha{flex-direction:column;--z:.34}.g-tiendas .ficha:first-child{grid-column:1/-1;flex-direction:row;--z:.46}.g-tiendas .ficha:first-child .fch{width:46%;height:auto}
+ .fch,.g-servicios .fch{width:auto;height:150px;min-height:0}.fch .mini{top:18px}.ficha .txt,.g-servicios .ficha .txt{padding:12px 12px 8px}.ficha h3{font-size:calc(var(--tm)*.76px)}.ficha dl{margin:10px 0;gap:8px}.ficha:not(:first-child) dl div+div,.g-servicios dl div+div,.g-cupos dl div+div{display:none}.ficha:not(:first-child) dt,.g-servicios dt,.g-cupos dt{display:none}.entr{gap:0 12px}
+}
 
 /* ===== Marco de la demo ===== */
 body.endemo{overflow:hidden;height:100%;position:fixed;inset:0}
@@ -241,7 +252,7 @@ body.endemo{overflow:hidden;height:100%;position:fixed;inset:0}
 @media(max-width:480px){.neg .fila{flex-wrap:wrap}.neg .fila .cre{min-width:128px}.neg .fila .der,.neg .fila .accs{margin-left:auto}}
 .ev.co{flex-direction:row;align-items:center;gap:8px;padding-block:0}.ev.co b{flex:none}
 
-.ft{display:block;width:100%;height:100%;background-size:cover;background-position:center;background-color:var(--cs)}.pcu{overflow:hidden}.pcu .ft{border-radius:inherit}.ft.prod{border-radius:10px}.pos .ft.prod{width:100%;height:78px}.cuar .ft{height:84px;border-radius:12px}
+.ft{display:block;width:100%;height:100%;background-size:cover;background-position:center;background-color:var(--cs)}.pcu{overflow:hidden}.pcu .ft{border-radius:inherit}.ft.prod{border-radius:10px}.ft:where(.prod){width:54px;height:54px;flex:none}.pos .ft.prod{width:100%;height:78px}.cuar .ft{height:84px;border-radius:12px}
 
 /* ---------- Fotos donde antes había dibujos ---------- */
 .autof{height:158px;overflow:hidden;border-radius:14px}.autoc .autof{margin:0}.a-taller .vista .autoc{padding:0 0 12px}.a-taller .vista .autoc>:not(.autof){padding-inline:16px}.a-taller .vista .autof{border-radius:14px 14px 0 0}
@@ -2323,7 +2334,7 @@ const contexto = (d, l) => {
     d, s, u, l, o: ui[d.id][l === 'c' ? 'n' : 'c'],
     ir(v, p = '') { if (u.v === v && String(u.p) === String(p)) { u.h = null; return; } u.pila.push([u.v, u.p]); u.v = v; u.p = p; u.h = null; },
     tab(v, p = '') { u.pila = []; u.v = v; u.p = p; u.h = null; },
-    atras() { const a = u.pila.pop(); if (a) [u.v, u.p] = a; else u.v = d[l].ini; u.h = null; },
+    atras() { vuelve = l; const a = u.pila.pop(); if (a) [u.v, u.p] = a; else u.v = d[l].ini; u.h = null; },
     hoja(n, p = '') { u.h = { n, p }; }, cerrar() { u.h = null; },
     /* De la página web a la app del cliente */
     app(v, p = '') { const c = contexto(d, 'c'); if (v) c.tab(v, p); ver = innerWidth >= 1100 ? 'juntos' : 'c'; sola = false; c.toast('Seguimos en la app'); },
@@ -2390,10 +2401,10 @@ const LOGO = `<svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><path d=
 /* La página web, dentro de una ventana con su dirección o sola a pantalla completa */
 const htmlWeb = d => `<div class="web w-${d.id} a-${d.id}" style="${vars(d)}" data-lado="w" data-k="${d.id}" tabindex="-1">${d.w.h(est[d.id], ui[d.id].w, ui[d.id].c)}</div>${flota('w')}`;
 const htmlMarco = d => `<div class="vent ${angosta && innerWidth >= 700 ? 'ang' : ''}"><div class="dir"><span>${ic('candado', 14)}${d.w.url}</span><div role="group" aria-label="Tamaño de la página"><button type="button" aria-pressed="${!angosta}" data-g="ancho|">Computadora</button><button type="button" aria-pressed="${angosta}" data-g="ancho|1">Celular</button></div><button type="button" class="sol" data-g="sola|1">Ver sola</button></div><div class="wcaja">${htmlWeb(d)}</div></div>`;
-const htmlSola = d => `<div class="wsola"><div class="barra0"><button type="button" class="volver" data-g="sola|">${ic('atras', 16)}Volver a la demo</button><span>${d.w.url}</span></div><div class="wcaja">${htmlWeb(d)}</div></div>`;
+const htmlSola = d => `<div class="wsola" data-k="${d.id}-sola" tabindex="-1"><div class="barra0"><button type="button" class="volver" data-g="sola|">${ic('atras', 16)}Volver a la demo</button><span>${d.w.url}</span></div><div class="wcaja">${htmlWeb(d)}</div></div>`;
 const htmlDemo = d => {
   const lado = ver === 'juntos' ? 'c' : ver, j = juntos(), hs = hechos[d.id], g = d.guia, k = g.findIndex(p => !hs.includes(p[3])), i = APPS.indexOf(d), sig = APPS[(i + 1) % APPS.length];
-  return `<div class="demo ${j ? 'juntos' : 'uno'} es-${lado}" style="--suelo:${d.suelo};--sc:${d.tinta || d.t.c}">
+  return `<div class="demo ${j ? 'juntos' : 'uno'} es-${lado}" style="--suelo:${d.suelo};--sc:${d.tinta || d.t.c}" data-k="${d.id}" tabindex="-1">
   <header class="top"><button type="button" class="ib" data-g="inicio" aria-label="Todas las apps">${ic('atras')}</button><div class="quien"><b>${d.nom}</b><span>${d.neg}</span></div>
   <div class="seg" role="group" aria-label="Qué lado ver">${(innerWidth >= 1100 ? [['juntos', 'Los dos']] : []).concat([['c', 'Cliente'], ['n', 'Negocio'], ['w', innerWidth >= 700 ? 'Página web' : 'Página']]).map(([v, t]) => `<button type="button" aria-pressed="${innerWidth >= 1100 ? ver === v : lado === v}" data-g="ver|${v}">${t}${v !== 'juntos' && v !== 'w' && !visible(v) && suma(est[d.id].av[v], a => a.n) ? '<i></i>' : ''}</button>`).join('')}</div>
   <button type="button" class="tb" data-g="info">${ic('todo', 18)}<span>Qué incluye</span></button><button type="button" class="tb rei" data-g="reinicia">${ic('reponer', 18)}<span>Empezar de cero</span></button></header>
@@ -2406,40 +2417,88 @@ const htmlInfo = d => `<div class="infov"><div class="velo" data-g="info"></div>
   <p class="gi">${INFO[d.id].idea}</p><h3>Para quién es</h3><p>${INFO[d.id].para}</p><h3>Todo lo que puede llevar</h3><p class="men">La demo enseña lo principal. La app final se arma con lo que cada negocio necesite.</p><div class="gru">${INFO[d.id].gru.map(([i, t, l]) => `<section><h4>${ic(i, 18)}${t}</h4><ul>${l.map(z => `<li>${z}</li>`).join('')}</ul></section>`).join('')}</div>
   <div class="infop">${btn('Empezar esta demo de cero', '', 'l', 'data-g="reinicia"')}</div><p class="men">El negocio, las personas y los precios son inventados. Nada se cobra ni se envía de verdad.</p></div></div>`;
 
-let raiz, vistaPrev = '';
-const scrolls = {};
+let raiz, casa = null, vuelve = '';
+/* Alturas de lectura: las de cada pantalla de la app y la de la página web */
+let altos = {}, altoW = null;
+const PANT = '.vista,.cue', claveP = e => lado(e) + e.dataset.k;
 function pinta() {
-  if (!abierta) { document.title = 'Demos GetBackStudios'; document.body.className = 'enportada'; pon(raiz, htmlPortada()); vistaPrev = ''; return; }
+  /* La portada se arma una sola vez. Mientras hay una demo abierta está fuera de la página: así nunca se ven las dos */
+  if (!abierta) {
+    document.title = 'Demos GetBackStudios'; document.body.className = 'enportada'; altos = {}; altoW = null;
+    if (!casa) { casa = document.createElement('div'); casa.className = 'casa'; casa.innerHTML = htmlPortada(); }
+    if (raiz.firstChild !== casa) raiz.replaceChildren(casa);
+    refresca(); cuadra(); return;
+  }
+  if (raiz.firstChild === casa) raiz.replaceChildren();
   const d = abierta; prepara(d); document.title = `${d.nom}, demo`; document.body.className = 'endemo';
   const act0 = document.activeElement, dentro = act0 && act0 !== document.body, eraHoja = !!$('.hoja'), infoA = !!$('.info');
-  const w0 = $('.web'), lug = MOV.antes(w0);
+  const w0 = $('.web'), lug = MOV.antes(w0); if (w0) altoW = { id: w0.dataset.k, y: w0.scrollTop };
+  for (const e of $$(PANT, raiz)) if (lado(e)) altos[claveP(e)] = e.scrollTop;
   try { pon(raiz, sola ? htmlSola(d) : htmlDemo(d)); } catch (e) {
     console.error(e); if (pinta.otra) throw e; pinta.otra = 1; reinicia(d); pon(raiz, htmlDemo(d)); pinta.otra = 0;
   }
-  const w1 = $('.web'); if (w1 && w1 === w0) MOV.despues(w1, lug); MOV.mira(w1);
+  const w1 = $('.web'); if (w1 && w1 === w0) MOV.despues(w1, lug); else if (w1 && altoW?.id === w1.dataset.k) w1.scrollTop = altoW.y; MOV.mira(w1);
+  if (vuelve) { for (const e of $$(PANT, raiz)) if (lado(e) === vuelve) e.scrollTop = altos[claveP(e)] || 0; vuelve = ''; }
   const h = $('.hoja') || null, i = $('.info');
   if (i && !infoA) i.focus({ preventScroll: true });
   else if (h && !h.contains(document.activeElement)) h.focus({ preventScroll: true });
   else if (dentro && !document.body.contains(act0)) { const v = eraHoja && pinta.origen ? $$('[data-a]').find(e => e.dataset.a === pinta.origen) : null; (v || $('.vista') || $('.cue'))?.focus({ preventScroll: true }); }
   const s = $('.guia .aho'); if (s && innerWidth < 900 && s.parentElement.scrollWidth > s.parentElement.clientWidth) s.parentElement.scrollLeft = s.offsetLeft - s.parentElement.offsetLeft - 12;
+  cuadra();
 }
 const G = {
-  inicio() { location.hash = ''; if (!location.hash) abre(null); setTimeout(() => { if (abierta && !location.hash) abre(null); }, 80); }, ver(v) { ver = v; if (puente && visible(puente.l)) puente = null; const o = v === 'juntos' ? null : v; if (o && o !== 'w' && abierta) est[abierta.id].av[o].forEach(a => a.n = 0); },
+  inicio() { abre(null); }, ver(v) { ver = v; if (puente && visible(puente.l)) puente = null; const o = v === 'juntos' ? null : v; if (o && o !== 'w' && abierta) est[abierta.id].av[o].forEach(a => a.n = 0); },
   info() { info = !info; }, reinicia() { reinicia(abierta); info = null; }, sinpuente() { puente = null; },
   puente() { const p = puente; puente = null; if (innerWidth < 1100 || ver !== 'juntos') ver = p.l; ruta(contexto(abierta, p.l), p.r); },
   paso(n) { const [, l, r] = abierta.guia[n]; if (!visible(l)) ver = l; const x = contexto(abierta, l), [v, p] = r.split('|'); x.tab(v, valor(p)); puente = null; },
-  sola(v) { sola = !!v; try { history.replaceState(null, '', `#${abierta.id}-${v ? 'sitio' : 'pagina'}`); } catch { /* vista previa sin historial */ } }, ancho(v) { angosta = !!v; },
+  sola(v) { sola = !!v; }, ancho(v) { angosta = !!v; },
   ancla(k) { const w = $('.web'), t = k ? $(`[data-s="${k}"]`, w) : w; $$('details.wmen[open]', w).forEach(m => m.removeAttribute('open')); const ca = $('.wh', w), y = k ? t.getBoundingClientRect().top - w.getBoundingClientRect().top + w.scrollTop - (ca && getComputedStyle(ca).position === 'sticky' ? ca.offsetHeight + 12 : 0) : 0; w.scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); if (k) { t.tabIndex = -1; t.focus({ preventScroll: true }); } },
-  abre(id) { location.hash = id; setTimeout(() => { if (abierta?.id !== id.split('-')[0]) abre(id); }, 80); },
+  abre(id) { abre(id); },
 };
+/* Al salir de una demo se cierran sus ventanas y queda en su pantalla de inicio; los pedidos y avances se conservan */
+const suelta = d => { for (const l of ['c', 'n']) { const u = ui[d.id]?.[l]; if (u) { u.h = null; u.pila = []; u.v = d[l].ini; u.p = ''; } } };
 const abre = id => {
-  const [i, l] = (id || '').split('-'); abierta = porId(i) || null; info = null; puente = null; toasts = { c: null, n: null }; push = { c: null, n: null };
-  if (abierta) { sola = l === 'sitio'; if (l === 'negocio') ver = 'n'; else if (l === 'pagina' || l === 'sitio') ver = 'w'; else if (l === 'cliente') ver = 'c'; else ver = innerWidth >= 1100 ? 'juntos' : 'c'; }
-  scrollTo(0, 0); pinta(); if (!abierta && abre.de) { const t = $(`.ficha [data-g="abre|${abre.de}"]`); t?.focus({ preventScroll: true }); t?.scrollIntoView({ block: 'center' }); } abre.de = abierta?.id;
+  const [i, l] = (id || '').split('-'), d = porId(i) || null, de = abierta; if (!d && !de && casa) return;
+  if (de && de !== d) suelta(de);
+  if (d && !de && casa) { casa.y = scrollY; casa.foco = casa.contains(document.activeElement) ? document.activeElement : null; casa.de = d.id; }
+  abierta = d; info = null; puente = null; toasts = { c: null, n: null }; push = { c: null, n: null }; pinta.origen = '';
+  if (d) { sola = l === 'sitio'; if (l === 'negocio') ver = 'n'; else if (l === 'pagina' || l === 'sitio') ver = 'w'; else if (l === 'cliente') ver = 'c'; else ver = innerWidth >= 1100 ? 'juntos' : 'c'; }
+  pinta();
+  if (d) { scrollTo(0, 0); if (d !== de) raiz.firstChild.focus({ preventScroll: true }); return; }
+  /* De vuelta en la portada: el mismo lugar y el mismo botón, o la ficha de la última demo que se abrió */
+  const t = $(`.ficha [data-g="abre|${de?.id}"]`); scrollTo({ top: casa.y || 0, behavior: 'instant' });
+  if (de && casa.de !== de.id) { t?.focus({ preventScroll: true }); t?.closest('.ficha').scrollIntoView({ block: 'center', behavior: 'instant' }); } else (casa.foco || t)?.focus({ preventScroll: true });
+};
+
+/* ---------- Botón Atrás ----------
+   El historial tiene tres niveles: 0 la portada, 1 una demo, 2 algo abierto dentro (una hoja, una pantalla o la página sola).
+   Lo que se ve manda: cuadra() deja el historial igual a la pantalla. Si el navegador no da historial, todo sigue con los botones. */
+let niv = 0, mov = 0, conHist = true;
+const lados = () => juntos() ? ['c', 'n'] : ver === 'w' ? [] : [ver === 'juntos' ? 'c' : ver];
+const porCerrar = () => { if (info) return ['info']; const u = ui[abierta.id]; for (const l of lados()) if (u[l].h) return ['hoja', l]; for (const l of lados()) if (u[l].pila.length) return ['pila', l]; return sola ? ['sola'] : null; };
+const cierra = () => { const [q, l] = porCerrar() || []; if (q === 'info') info = null; else if (q === 'hoja') ui[abierta.id][l].h = null; else if (q === 'pila') contexto(abierta, l).atras(); else if (q === 'sola') sola = false; };
+const ruta0 = () => !abierta ? '' : abierta.id + (ver === 'w' ? sola ? '-sitio' : '-pagina' : ver === 'n' ? '-negocio' : ver === 'c' && innerWidth >= 1100 ? '-cliente' : '');
+const anota = (n, nuevo) => { try { history[nuevo ? 'pushState' : 'replaceState']({ gb: n }, '', '#' + ruta0()); niv = n; } catch { conHist = false; } };
+const mueve = k => { mov = setTimeout(llego, 600); history.go(k); };
+const llego = () => { clearTimeout(mov); mov = 0; niv = history.state?.gb ?? niv; cuadra(); };
+const cuadra = () => {
+  if (!conHist || mov) return; const q = !abierta ? 0 : porCerrar() ? 2 : 1;
+  if (q < niv) return mueve(q - niv);
+  if (q > niv) while (conHist && niv < q) anota(niv + 1, true);
+  else if (location.hash.slice(1) !== ruta0()) anota(niv, false);
+};
+const alMover = () => {
+  if (mov) return llego(); const n = history.state?.gb, antes = niv;
+  if (n === undefined) { const h = location.hash.slice(1); if (h === ruta0()) return; niv = porId(h.split('-')[0]) ? Math.max(1, antes) : 0; try { history.replaceState({ gb: niv }, '', '#' + h); } catch { conHist = false; } return abre(h); } // escribieron otra dirección
+  niv = n;
+  if (!n) return abre(null);
+  if (!abierta) return abre(location.hash.slice(1));
+  if (n < antes) { cierra(); if (porCerrar()) mueve(1); }
+  pinta(); guarda();
 };
 const lado = e => e.closest('[data-lado]')?.dataset.lado;
 document.addEventListener('click', e => {
-  const g = e.target.closest('[data-g]'); if (g) { const [n, ...a] = g.dataset.g.split('|'); G[n](...a.map(valor)); guarda(); if (n !== 'inicio' && n !== 'abre' && n !== 'grupo' && n !== 'ancla') pinta(); return; }
+  const g = e.target.closest('[data-g]'); if (g) { const [n, ...a] = g.dataset.g.split('|'); G[n](...a.map(valor)); guarda(); if (n !== 'inicio' && n !== 'abre' && n !== 'elige' && n !== 'ancla') pinta(); return; }
   const a = e.target.closest('[data-a]'); if (!a || a.disabled) return;
   if (!$('.hoja')) pinta.origen = a.dataset.a; ejecuta(lado(a), a.dataset.a);
 });
@@ -2459,7 +2518,15 @@ document.addEventListener('drop', e => { const z = e.target.closest?.('[data-z]'
 document.addEventListener('dragend', () => { arr = null; $$('.sobre,.va').forEach(x => x.classList.remove('sobre', 'va')); });
 setInterval(() => { if (abierta?.tic && !document.hidden) { const x = contexto(abierta, 'c'); if (abierta.tic(x)) { guarda(); pinta(); } } }, 1000);
 let anch = innerWidth; addEventListener('resize', () => { const a = anch >= 1100, b = innerWidth >= 1100; anch = innerWidth; if (a !== b && abierta) { if (b && ver !== 'juntos' && ver !== 'w') ver = 'juntos'; else if (!b && ver === 'juntos') ver = 'c'; } if (a !== b) pinta(); });
-addEventListener('hashchange', () => abre(location.hash.slice(1)));
+addEventListener('popstate', alMover); addEventListener('hashchange', () => { if (!mov && !history.state) alMover(); });
+try { history.scrollRestoration = 'manual'; } catch { /* vista previa */ }
+addEventListener('pagehide', () => { try { sessionStorage.setItem('gb-y', abierta ? casa?.y || 0 : scrollY); } catch { /* sin memoria */ } });
+/* Arranca donde diga la dirección, con la portada siempre debajo para poder volver */
+const arranca = () => {
+  const h = location.hash.slice(1), g = history.state?.gb; raiz = $('#raiz');
+  if (g !== undefined) niv = g; else { try { history.replaceState({ gb: 0 }, '', '#'); } catch { conHist = false; } }
+  abre(h); if (!abierta) { let y = 0; try { y = +sessionStorage.getItem('gb-y') || 0; } catch { /* sin memoria */ } if (g !== undefined) scrollTo(0, y); }
+};
 
 /* Piezas comunes de las páginas web. Cada página pone su propia forma y su propio estilo. */
 const W = {
@@ -3654,7 +3721,7 @@ porId('evento').w = {
 };
 
 }
-/* Portada: índice por tipo de negocio y una ficha por demo, con la app de verdad en pequeño */
+/* Portada: escoges tu negocio arriba y abajo está la ficha de cada demo, con la app de verdad en pequeño */
 const GRUPOS = [
   ['tiendas', 'Tiendas y comida', 'Venden productos: pedido, pago y entrega.', ['pastel', 'truck', 'super', 'flor', 'ferre']],
   ['servicios', 'Servicios y citas', 'Atienden caso por caso: cita, seguimiento y cobro.', ['vet', 'taller', 'tecnico', 'legal']],
@@ -3676,26 +3743,50 @@ const RESUMEN = {
   hostal: ['Hostales y tours', 'Reserva el cuarto, se registra antes y compra tours.', 'Ve los cuartos, los tours y la limpieza en un solo panel.'],
   evento: ['Salones de eventos', 'Escoge la fecha, arma el evento y sienta a los invitados.', 'Aprueba solicitudes y lleva los pagos y pendientes.'],
 };
-Object.assign(G, { grupo(g) { const t = $('#g-' + g); t.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); t.focus({ preventScroll: true }); } });
-const avance = d => { const n = hechos[d.id].length, t = d.guia.length; return !n ? 'Probar la demo' : n < t ? `Seguir, ${n} de ${t} pasos` : 'Abrir otra vez'; };
-function htmlFicha(d, grande) {
-  const [tipo, cli, neg] = RESUMEN[d.id];
-  return `<article class="ficha ${grande ? 'ancha' : ''}" style="--bg:${d.suelo};--tx:${d.tx || '#17131a'};--tf:${d.tf};--ts:${d.ts || '100%'};--tm:${d.tm || 25}">
-  <div class="txt"><h3>${tipo}</h3><p class="nom">Demo: ${d.nom}</p>
-  <dl><div><dt>${ic('telefono', 18)}Cliente</dt><dd>${cli}</dd></div><div><dt>${ic('tienda', 18)}Negocio</dt><dd>${neg}</dd></div></dl>
-  <button type="button" class="abre" data-g="abre|${d.id}" aria-label="${avance(d)}: ${d.nom}, ${tipo.toLowerCase()}">${avance(d)}${ic('sigue', 18)}</button><button type="button" class="abrew" data-g="abre|${d.id}-pagina" aria-label="Ver la página web de ${d.nom}">Ver su página web</button></div>
-  ${grande ? `<div class="minin" inert aria-hidden="true">${miniatura(d, 'n')}</div>` : ''}<div class="mini" inert aria-hidden="true">${miniatura(d, 'c')}</div></article>`;
-}
+/* id: [cómo se dice, foto de arriba, foto de la ficha, qué parte de la foto de arriba se ve] */
+const TENGO = {
+  pastel: ['una', 'pastelería', 'p-nina', 'boda', '5% 50%'], truck: ['un', 'food truck', 't-bus', 't-truck', '55% 50%'], super: ['un', 'minisúper', 'u-cocina', 'm-verdura'], flor: ['una', 'floristería', 'l-taller', 'l-mercado'], ferre: ['una', 'ferretería', 'd-nelson', 'c-pared', '50% 22%'],
+  vet: ['una', 'veterinaria', 'perro', 'v-corgi', '20% 50%'], taller: ['un', 'taller', 'taller', 'motor'], tecnico: ['un', 'servicio técnico', 'k-tec', 'k-edif'], legal: ['una', 'oficina legal', 'n-neg', 'firma'],
+  gym: ['un', 'gimnasio', 'boxeo', 'y-spin'], academia: ['una', 'academia', 'w-guitarra', 'w-tutu'], hostal: ['un', 'hostal', 'h-muelle', 'i-hamaca'], evento: ['un', 'salón de eventos', 'e-luces', 'e-noche'],
+};
+const avance = d => { const n = hechos[d.id].length, t = d.guia.length; return !n ? 'Probar la app' : n < t ? `Seguir, ${n} de ${t}` : 'Abrir otra vez'; };
+const tinte = d => `--bg:${d.suelo};--tx:${d.tx || '#17131a'};--tf:${d.tf};--ts:${d.ts || '100%'};--tm:${d.tm || 25}`;
+const resumen = id => `<dl><div><dt>${ic('telefono', 17)}Cliente</dt><dd>${RESUMEN[id][1]}</dd></div><div><dt>${ic('tienda', 17)}Negocio</dt><dd>${RESUMEN[id][2]}</dd></div></dl>`;
+const entradas = (d, c = '') => `<div class="entr ${c}"><button type="button" class="abre" data-g="abre|${d.id}" data-av="${d.id}" aria-label="${avance(d)}: ${d.nom}">${avance(d)}</button><button type="button" class="abrew" data-g="abre|${d.id}-pagina" aria-label="Ver la página web de ${d.nom}">Ver su página</button></div>`;
+const htmlFicha = d => `<article class="ficha" style="${tinte(d)}"><div class="fch">${ft(TENGO[d.id][3])}<div class="mini" inert aria-hidden="true">${miniatura(d, 'c')}</div></div>
+  <div class="txt"><h3>${RESUMEN[d.id][0]}</h3><p class="nom">${d.nom}</p>${resumen(d.id)}${entradas(d)}</div></article>`;
+const tengoTx = d => { const [un, n] = TENGO[d.id]; return `<h1><span>Tengo ${un}</span> <b style="--n:${Math.max(n.length, 8)}">${n}</b></h1>${resumen(d.id)}${entradas(d, 'gran')}`; };
+const tengoFo = d => `<div class="tg-f" style="--po:${TENGO[d.id][4] || '50% 50%'}">${ft(TENGO[d.id][2])}<div class="mini" inert aria-hidden="true">${miniatura(d, 'c')}</div></div>`;
 function htmlPortada() {
-  APPS.forEach(prepara);
-  return `<header class="hero"><div class="marca0">${LOGO}<span>GetBackStudios</span></div>
-  <div class="intro"><h1><span>13 apps para</span> <span>13 negocios</span></h1><p>Cada negocio tiene su app, su panel y su página web. Entra y úsalos: lo que pide el cliente le llega al negocio.</p></div>
-  <nav class="indice" aria-label="Demos por tipo de negocio">${GRUPOS.map(([g, t, , ids]) => `<div><button type="button" class="ig" data-g="grupo|${g}">${t}</button><ul>${ids.map(id => `<li><button type="button" data-g="abre|${id}">${RESUMEN[id][0]}</button></li>`).join('')}</ul></div>`).join('')}</nav></header>
-  <main class="port">${GRUPOS.map(([g, t, x, ids]) => `<section aria-labelledby="g-${g}"><header class="gt"><h2 id="g-${g}" tabindex="-1">${t}</h2><p>${x}</p></header><div class="fichas">${ids.map((id, i) => htmlFicha(porId(id), ids.length % 2 && !i)).join('')}</div></section>`).join('')}</main>
+  APPS.forEach(prepara); const d = porId(elegido);
+  return `<header class="cabz">${LOGO}<b>GetBackStudios</b><p>13 negocios, cada uno con su app, su panel y su página web. Entra y úsalos.</p></header>
+  <section class="tengo" style="${tinte(d)}" aria-label="Escoge tu negocio"><div class="tg-t">${tengoTx(d)}</div><div class="tg-v">${tengoFo(d)}</div>
+  <nav class="indice" aria-label="Escoge tu negocio">${GRUPOS.flatMap(g => g[3]).map(id => `<button type="button" data-g="elige|${id}" aria-pressed="${id === elegido}">${may(TENGO[id][1])}</button>`).join('')}</nav></section>
+  <main class="port">${GRUPOS.map(([g, t, x, ids]) => `<section class="g-${g}" aria-labelledby="g-${g}"><header class="gt"><h2 id="g-${g}">${t}</h2><p>${x}</p></header><div class="fichas">${ids.map(id => htmlFicha(porId(id))).join('')}</div></section>`).join('')}</main>
   <footer class="piep">Los negocios, las personas y los precios son inventados. Nada se cobra ni se envía, y lo que hagas se guarda solo en este navegador. Fotos de Unsplash, con licencia libre.</footer>`;
 }
+/* La portada no se vuelve a dibujar: solo cambia el avance de cada demo */
+function refresca() { for (const b of $$('[data-av]', casa)) { const d = porId(b.dataset.av), t = avance(d); if (b.textContent !== t) { b.textContent = t; b.setAttribute('aria-label', `${t}: ${d.nom}`); } } }
+/* Cambia el negocio de arriba. La foto nueva tapa a la anterior, que se quita al terminar */
+let elegido = 'pastel', paseo = 0;
+const quieto = matchMedia('(prefers-reduced-motion:reduce)');
+const elige = id => {
+  if (id === elegido || !casa) return; elegido = id; const d = porId(id), s = $('.tengo', casa), t = $('.tg-t', s), v = $('.tg-v', s), ind = $('.indice', s);
+  s.style.cssText = tinte(d); t.innerHTML = tengoTx(d); for (const b of ind.children) b.setAttribute('aria-pressed', b.dataset.g === 'elige|' + id);
+  const b = $('[aria-pressed=true]', ind); if (ind.scrollWidth > ind.clientWidth) ind.scrollTo({ left: b.offsetLeft - ind.clientWidth / 2 + b.offsetWidth / 2, behavior: quieto.matches ? 'instant' : 'smooth' });
+  while (v.children.length > 1) v.firstChild.remove(); const viejo = v.firstChild; v.insertAdjacentHTML('beforeend', tengoFo(d)); const nuevo = v.lastChild;
+  if (quieto.matches || document.hidden || !nuevo.animate) return viejo.remove();
+  const SU = 'cubic-bezier(.16,1,.3,1)'; [...t.children].forEach((e, i) => e.animate([{ opacity: 0, translate: '0 18px' }, { opacity: 1, translate: '0 0' }], { duration: 480, delay: i * 55, easing: SU, fill: 'backwards' }));
+  nuevo.animate([{ clipPath: 'inset(0 0 0 100%)' }, { clipPath: 'inset(0 0 0 0)' }], { duration: 620, easing: SU }).finished.catch(() => { }).then(() => viejo.remove());
+  $('.mini', nuevo).animate([{ translate: '60px 40px' }, { translate: '0 0' }], { duration: 760, easing: SU });
+};
+G.elige = id => { para(); elige(id); };
+/* Pasea una vuelta por los negocios hasta que alguien toca, baja o usa el teclado */
+const para = () => { clearInterval(paseo); paseo = 0; };
+const pasea = () => { if (quieto.matches || abierta) return; let n = 0; paseo = setInterval(() => { if (document.hidden) return; if (abierta || ++n > APPS.length) return para(); elige(APPS[(APPS.findIndex(a => a.id === elegido) + 1) % APPS.length].id); }, 3600); };
+for (const e of ['pointerdown', 'keydown', 'wheel', 'touchstart']) addEventListener(e, para, { passive: true, capture: true });
 const minis = {};
 function miniatura(d, l) { const k = d.id + l; if (minis[k]) return minis[k]; const e = est[d.id], u = ui[d.id]; est[d.id] = d.s(); est[d.id].av = { c: [], n: [] }; ui[d.id] = nuevoUi(d); if (d.mini) Object.assign(ui[d.id].c, d.mini); const h = (l === 'n' ? htmlNeg(d) : htmlCli(d, 1)).replace(/ id="i-[^"]*"/g, ''); est[d.id] = e; ui[d.id] = u; return minis[k] = h; }
-raiz = $('#raiz'); abre(location.hash.slice(1));
+arranca(); pasea();
 
 </script></body></html>
